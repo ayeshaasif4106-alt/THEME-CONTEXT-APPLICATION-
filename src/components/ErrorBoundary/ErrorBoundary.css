@@ -1,0 +1,23 @@
+.error-boundary {
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-danger);
+  color: var(--color-text);
+  text-align: center;
+}
+
+.error-boundary__retry {
+  margin-top: 16px;
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.error-boundary__retry:hover {
+  opacity: 0.9;
+}
